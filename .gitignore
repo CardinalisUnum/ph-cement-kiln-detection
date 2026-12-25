@@ -1,0 +1,35 @@
+# Notebook outputs
+chp_lab/
+chp_lab_results.zip
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.vscode/
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# Personal planning notes: never publish
+private/
+
+# Model weights and third-party source files: record the hash and source instead
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.safetensors
+*.tif
+*.tiff
+*.pdf
+.pytest_cache/
